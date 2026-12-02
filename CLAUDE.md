@@ -19,6 +19,7 @@ Nunca inventes una política del taller. Si una decisión es de Pauli, anotala c
 ## Estado actual
 
 - **Fase 0 terminada:** publicada en https://duranmf89.github.io/hipatia-ceramica/ e instalable en el celular.
+- **Demo de venta congelada:** ese link se publica desde la rama `demo` (commit `d3cdced`) y se usa para mostrar la app. No se toca sin que Francisco lo pida. El desarrollo sigue en `main` y se prueba en localhost.
 - **Fase 1 en curso:** recorrer todos los flujos, corregir lo que no cierra y responder las preguntas abiertas.
 - Todo vive en `index.html`: HTML, CSS y JS en un solo archivo. Los datos de prueba se guardan en `localStorage` con la clave `hipatia-demo` (versión 6) y "Empezar de cero" los reinicia.
 - Login, Mercado Pago y WhatsApp están **simulados**. No hay servidor.
