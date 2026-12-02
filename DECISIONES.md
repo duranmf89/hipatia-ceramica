@@ -49,3 +49,19 @@ Una fila por decisión. ID es el código de la pregunta (C1, P4, PA2...) o, si n
 | 2026-11-17 | W1 | Pendiente Pauli. Provisorio: el aviso de taller cerrado le llega siempre a la alumna, aunque haya apagado sus recordatorios; su cuenta lo aclara. Pauli puede apagarlo para todas desde Ajustes. | Pendiente Pauli |
 | 2026-11-17 | W2 | Pendiente Pauli. Provisorio: no salen recordatorios de pago automáticos después del día de pago; Pauli usa "Recordar" a mano desde Cobros. | Pendiente Pauli |
 | 2026-11-17 | W3 | Pendiente Pauli. Provisorio: los avisos generales llegan en la app y por WhatsApp a todas las alumnas, también a las que están en pausa. | Pendiente Pauli |
+| 2026-12-02 | P1, P7 | **Cambio de modelo: la cuota pasa de mensual a pack por alumna.** Cada alumna paga un pack de clases con turno fijo (por ejemplo, todos los sábados de 10 a 12) y el pack se renueva cuando termina, no el día 1. Pauli propone ofrecer packs de 4, 6 y 8 clases. Una alumna nueva arranca su pack el día que empieza, sin prorrateo. | Pauli |
+| 2026-12-02 | P1 | El pack figura "Debe" desde el día siguiente a la última clase del pack (a las 0 h) si no renovó. | Pauli |
+| 2026-12-02 | P3 | Quien debe puede reservar 2 clases más de su turno fijo. La tercera no la puede reservar hasta que pague. | Pauli |
+| 2026-12-02 | R2 | Como máximo se puede deber 1 mes y 2 semanas. Quien debe y ya no puede reservar ve un aviso muy visible de que debe y no puede seguir reservando. | Pauli |
+| 2026-12-02 | P4, Flujo 6 | Pauli puede cambiar el precio del pack en cualquier momento y la app avisa enseguida que el precio cambió. Quien ya pagó su pack paga el precio nuevo recién al renovar; quien todavía no pagó paga el precio nuevo. | Pauli |
+| 2026-12-02 | PA1 | **Se quita la pausa de la app.** En su lugar, la alumna puede reprogramar hasta 2 clases del pack, dentro de las semanas del pack más 1 semana extra (por si quiere reprogramar la última). | Pauli |
+| 2026-12-02 | P6 | Confirmado: no hay pagos parciales; se pagan conceptos enteros. | Pauli |
+| 2026-12-02 | C6 | Confirmado: las clases perdidas porque el taller cierra no vencen. | Pauli |
+| 2026-12-02 | Flujo 5 | La clase de prueba no se cobra y ocupa un lugar en la clase (y en la agenda). | Pauli |
+| 2026-12-02 | Flujo 6 | Confirmado: un horario nuevo arranca vacío; para quitar un horario con reservas, Pauli mueve antes a las alumnas. | Pauli |
+| 2026-12-02 | T1 | Una pieza comprada por transferencia queda reservada como máximo 48 h; si Pauli no confirma el pago en ese plazo, vuelve a la tienda. Pauli puede marcar a mano un pago recibido por fuera de la app (por ejemplo, en efectivo). La app no da por hecho que la plata "no llegó". | Pauli |
+| 2026-12-02 | T2 | Por ahora, envíos solo dentro de Córdoba capital. Pauli pregunta si se puede integrar una empresa de envíos que cotice precio y demora al comprar: pendiente de evaluar (Francisco). | Pauli |
+| 2026-12-02 | T3 | Cancelar un tallercito se arregla por fuera de la app, con Pauli. | Pauli |
+| 2026-12-02 | W1 | Pauli todavía no decidió si va a usar WhatsApp Business. Si lo usa, el aviso de taller cerrado llega siempre. | Pauli |
+| 2026-12-02 | W2 | Confirmado: no hay recordatorios de pago automáticos después del vencimiento; Pauli usa "Recordar" a mano. | Pauli |
+| 2026-12-02 | W3 | Los avisos generales van por separado: un botón para avisar en la app y otro para avisar por WhatsApp (que se manda a mano). Pauli elige uno, el otro o los dos. | Pauli |
